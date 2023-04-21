@@ -8,3 +8,7 @@
 * [Controls](controls)
 * [Crispness Menu](crispness)
 * [Command-line Parameters](params)
+
+* [Compatibility](compatibility)
+* [FAQ](faq)
+* [Changelog History](changelog-history)
