@@ -1,7 +1,7 @@
 ### Building
 * [Building on Linux](build-linux)
 * [Building on Windows](build-windows)
-* [Building on Mac](build-mac)
+* [Building on Mac](build-macos)
 
 ### In-Game
 * [Cheats](cheats)
